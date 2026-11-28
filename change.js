@@ -1,2 +1,2 @@
-console.log('change.js')
+console.log('conflicted.js')
 console.log('ver hi')
